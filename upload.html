@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Upload Data</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<nav>
+    <h2>Upload Voter Data</h2>
+</nav>
+
+<div class="upload-container">
+    <form onsubmit="uploadData(event)">
+        <label>Upload CSV File</label>
+        <input type="file" id="file" accept=".csv" required>
+
+        <label>Upload Images</label>
+        <input type="file" id="images" multiple>
+
+        <button type="submit">Upload & Detect</button>
+    </form>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
